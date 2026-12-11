@@ -2,16 +2,19 @@
 
 Seja Bem vindo ao Apocalipse [BR]! O servidor brasileiro mais dinâmico de Project Zomboid. Explore Knox County em regiões PvE e PvP, monte sua base e use o saldo dos abates de zumbis para comprar itens, mobília e veículos pela plataforma.
 
+**UTILIZE O SUMÁRIO AO LADO PARA NAVEGAR ENTRE TÓPICOS**
 
-## Login na plataforma
+# Login na plataforma
 
 Ao clicar em **Entrar com a Steam**, seu navegador abre a página oficial da Steam (`steamcommunity.com`). É lá que você entra na sua conta e confirma o acesso. A Steam cuida de toda a autenticação, incluindo a senha e a verificação pelo Steam Guard, quando ativado. Suas credenciais ficam com a Steam.
 
-Depois da confirmação, a Steam redireciona você de volta ao Apocalipse [BR]. A plataforma valida a confirmação com a Steam e usa o seu SteamID para identificar sua conta no servidor. Para exibir seu perfil, a plataforma usa o nome de exibição, o avatar e o link do perfil da Steam. O login da plataforma dispensa seu nome real, e-mail, telefone e documentos.
+Depois da confirmação, a Steam redireciona você de volta ao Apocalipse [BR]. A plataforma valida a confirmação com a Steam e usa o seu SteamID para identificar sua conta no servidor. 
+
+Para exibir seu perfil, a plataforma usa o nome de exibição, o avatar e o link do perfil da Steam. O login da plataforma dispensa seu nome real, e-mail, telefone e documentos.
 
 **A equipe do Apocalipse [BR] nunca pede dados pessoais ou credenciais Steam pelo chat do jogo, pelo Discord ou em chamados de suporte.** Digite sua senha e seus códigos de segurança **SOMENTE NA PÁGINA OFICIAL DA STEAM**.
 
-[Entrar com a Steam][entrar]
+[Entrar com a Steam][entrar] - [Política de privacidade][privacy]
 
 
 # Como jogar no servidor
@@ -34,11 +37,15 @@ ATENÇÃO ⚠️ PARA ENTRAR NO SERVIDOR ENTRE NA VERSÃO CORRETA:
 
 4. #### Adicione uma nova conta com o usuário e senha desejados e conecte
 
-### Launcher Apocalipse [BR] (RECOMENDADO) 
+# Launcher Apocalipse [BR] (RECOMENDADO) 
 
-O launcher para Windows abre a instalação do Project Zomboid que você baixou pela Steam, prepara os mods do perfil escolhido e oferece ajustes de desempenho.
+O Launcher Apocalipse [BR], **configura e prepara** mods java para os clients, de acordo com o perfil escolhido, oferece uma grande variedade de ajustes de desempenho para melhorias de FPS no seu jogo e possui a capacidade de realizar o seu login no servidor sem necessidade de senha.
 
-#### Baixar, instalar e jogar no Windows
+O Launcher possui integração nativa com a Steam e utiliza essa integração para associar o seu login Steam com o seu personagem no servidor automaticamente. **Você loga de maneira mais segura, sem digitar senhas**.
+
+Apenas disponível para windows até então, mas pode ser compilado para Linux.
+
+### Baixar, instalar e jogar no Windows
 
 1. [Entre na plataforma com a Steam][entrar] antes de abrir o launcher. Use a mesma conta Steam com que você joga Project Zomboid. Esse primeiro acesso registra seu SteamID na plataforma para o login automático.
 
@@ -46,12 +53,14 @@ O launcher para Windows abre a instalação do Project Zomboid que você baixou 
 
 3. Siga as instruções de configuração inicial, caso necessário identifique a pasta de instalação do Zomboid manualmente. O launcher depende da Steam aberta e logada na sua conta.
 
-4. Na aba **Project Zomboid**, selecione o perfil desejado e clique em **Atualizar e Jogar**. Aguarde a preparação dos mods e, quando o jogo abrir, selecione o Apocalipse [BR] no menu do jogo.
+4. Na aba **Project Zomboid**, selecione o perfil desejado e clique em **Atualizar e Jogar**. Aguarde a preparação dos mods e, quando o jogo abrir, selecione o servidor Apocalipse [BR] no menu do jogo. 
 
-#### Problemas comuns de download
+**O primeiro login manual é sempre necessário, pois o login automático depende do download dos mods do servidor.**
+
+### Problemas comuns de download e instalação
 
 É comum em máquinas com Windows SmartScreen padrão terem os seguintes bloqueios:
-1. #### O Arquivo Normalmente não é baixado
+1. #### "O Arquivo Normalmente não é baixado"
 
     ![Arquivo Normalmente não é baixado](assets/download-edge.jpg)
     - Clique no botão "..." indicado na imagem acima
@@ -70,7 +79,7 @@ O launcher para Windows abre a instalação do Project Zomboid que você baixou 
     - Clique na opção "Run anyway" ou "Executar mesmo assim" em português
 
 
-#### Verificar o link de download no VirusTotal
+### Verificar o link de download no VirusTotal
 
 Relatórios da plataforma **VirusTotal** sobre o Launcher do Apocalipse [BR]
 
@@ -79,13 +88,17 @@ Relatórios da plataforma **VirusTotal** sobre o Launcher do Apocalipse [BR]
 
 O link oficial redireciona para o instalador da versão mais recente. Para consultar o relatório do arquivo `.msi` que você baixou, [pesquise o SHA-256 do arquivo no VirusTotal][virustotal-busca]. Caso prefira, você também pode fazer o upload do instalador para o VirusTotal e validar diretamente o arquivo.
 
-#### Atualizações automáticas do launcher
+As proteções do windows são comuns para instaladores "Não assinados" em geral, essas permissões só precisam ser habilitadas uma única vez, o Launcher é preparado para atualizar automaticamente.
 
-Ao abrir, o launcher procura uma nova versão. Quando a atualização estiver pronta, feche o jogo e selecione **Atualizar e reiniciar**. Confirme a solicitação do Windows, se aparecer, e aguarde o launcher reabrir. Se a atualização falhar, você pode [baixar o instalador atual][launcher] e executá-lo manualmente.
+### Atualizações automáticas do launcher
+
+Ao abrir, o launcher procura uma nova versão. Quando a atualização estiver pronta, feche o jogo e selecione **Atualizar e reiniciar**. 
+
+Confirme a solicitação do Windows, se aparecer, e aguarde o launcher reabrir. Se a atualização falhar, você pode [baixar o instalador atual][launcher] e executá-lo manualmente.
 
 ![Aviso de nova versão com a opção Atualizar e reiniciar no launcher](assets/auto-update.jpg)
 
-#### Otimizações e mods Java autorizados
+### Otimizações e mods Java autorizados
 
 O launcher dispõe de várias configurações para otimizar uso de memória, processamento e, no geral, melhorar FPS dos clients. 
 
@@ -93,17 +106,19 @@ Em **Opções → Otimizações ApocBR**, passe o mouse sobre cada opção para 
 
 ![Otimizações clients](assets/otimicazoes.jpg)
 
-Ao clicar em **Atualizar e Jogar**, o launcher baixa e verifica os mods da Oficina previstos no perfil e prepara automaticamente os mods Java autorizados e suas dependências, como o ZombieBuddy. A lista de mods da partida multijogador segue as regras do servidor. Os perfis de [Viewpoint](#viewpoint) ajustam automaticamente as otimizações que precisam ficar desativadas por compatibilidade.
+Ao clicar em **Atualizar e Jogar**, o launcher baixa e verifica os mods da Oficina previstos no perfil e prepara automaticamente os mods Java autorizados e suas dependências, como o ZombieBuddy. 
+
+Os perfis de mods java como o [Viewpoint](#viewpoint) ajustam automaticamente as otimizações que precisam ficar desativadas por compatibilidade.
 
 ## Viewpoint
 
-O Apocalipse [BR] oferece **suporte nativo ao Project Viewpoint** é um mod opcional que permite explorar Project Zomboid em primeira ou terceira pessoa, com renderização 3D e opções de iluminação.
+O Apocalipse [BR] oferece **suporte nativo ao Project Viewpoint**. Tanto viewpoint quanto outros mods java mod opcionais que permite explorar Project Zomboid de uma forma completamente diferente.
 
 Para usufruir da configuração automática do Viewpoint, utilize o [Launcher do Apocalipse BR][launcher] com alguma das opções de perfil "Viewpoint", a depender de quais mods você deseja utilizar.
 
 ![Perfis de mod java](assets/perfis.jpg)
 
-Novos mods java client-side que forem suportados pelo server serão disponibilizados automaticamente via Launcher.
+Novos mods java que forem suportados pelo server serão disponibilizados automaticamente via Launcher.
 
 ## Carteira e lojas
 
@@ -148,38 +163,80 @@ O servidor possui funcionalidade dinâmicas.
 ### Primeiros passos
 
 - Siga o passo a passo de [Como jogar no servidor](#como-jogar-no-servidor) e consulte [Status da conta][conta] para conferir seu personagem, profissão, abates e tempo de sobrevivência registrados.
-- Se a conexão estiver instável, veja os endereços alternativos em [Proxy de Conexão][proxy].
-- **Guia em preparação** — como configurar o chat de voz, escolher o microfone e definir a tecla para falar.
+- Se a sua conexão com o server estiver instável, consulte nosso sistema de [Proxy de Conexão][proxy]. Ou confira o tópico de Proxy no guia.
+
+#### Fiz login no jogo, e agora?
+
+- Apenas jogue! Não é obrigatório realizar login no site ou utilizar o launcher. Todos os sistemas da plataforma são opcionais, o Apocalipse [BR] é gratuito e sempre será.
 
 ### Economia
 
-- **Ganhar saldo.** Abates de zumbis rendem dólares do apocalipse. Abra a [Carteira][carteira] para conferir o saldo da conta e as movimentações registradas.
-- **Transferir saldo.** Na seção **Enviar saldo**, localize o jogador, confira o destinatário e informe o valor antes de confirmar.
-- **Comprar e receber.** Para compras de [itens][loja] ou [mobília][mobilia], mantenha seu personagem conectado para receber a entrega. Na [Loja de carros][garagem], você também pode selecionar o servidor e um ponto livre no mapa para receber o veículo.
-- **Guias em preparação** — vendas e trocas entre jogadores, leilões e outras formas de negociar.
+- **Você ganha saldo** Por meio de abates de zumbis, conclusão de Missões (Quests) e pela venda de itens no mercado. Abra a [Carteira][carteira] para conferir o saldo da sua conta e todas as movimentações registradas.
+- **Para transferir saldo para outro usuário** Na seção "**Enviar saldo**", localize o jogador pelo Username do jogo, confira o destinatário e informe o valor antes de confirmar.
+- **Comprar e receber pelo site** Para compras de [itens][loja] ou [mobília][mobilia], mantenha seu personagem conectado para receber a entrega. Na [Loja de carros][garagem], você também pode selecionar o servidor e um ponto livre no mapa para receber o veículo.
+- **Guias de mercado in-game** — vendas e trocas entre jogadores, leilões e outras formas de negociar podem ser encontrados na sessão de Guias de Mods.
 
 ### Bases e safehouses
 
-- **Solicitar uma área.** Abra [Safehouses][safehouses], escolha o personagem responsável e marque a área no mapa. Revise a prévia do custo e os avisos antes de enviar o pedido.
-- **Consultar ou ampliar a base.** A mesma página mostra as solicitações e as bases registradas, além da opção de solicitar ampliação quando estiver disponível.
-- **Guias em preparação** — construções permitidas, proteção de itens e animais, permissões de acesso e efeito da inatividade sobre a proteção.
+- **Para solicitar uma área de safehouse** Abra a página [Safehouses][safehouses], marque a área desejada no mapa. Revise a prévia do custo e os avisos antes de enviar o pedido.
+- **Consultar ou ampliar a base.** A mesma página mostra o histórico das solicitações e da sua Safehouse registrada, além da opção de solicitar ampliação quando estiver disponível.
+- **Inatividade de safehouse** — safehouses são apagadas após 14 dias consecutivos sem o login do proprietário
+
+- **Não é permitido** — Safehouses que cruzem estradas, lojas, postos de gasolina, setores industriais, estação de polícia, acampamentos militares.
+
+- **É permitido** — Safehouse em prédio, hotéis, setores industriais vazios (sem loot), fazendas, safehouse avulsas
 
 ### Veículos e trailers
 
+O Servidor dispõe de um mod próprio de Claim de veículos, para verificar cada um:
+
 - **Consultar um veículo registrado.** Abra [Meus Veículos][veiculos] para ver os detalhes do veículo e sua posição no mapa.
-- **Comprar ou migrar.** Veja os modelos disponíveis na [Loja de carros][garagem]. Para movimentações entre servidores, consulte as opções em [Migração de Veículos][migracao].
-- **Guias em preparação** — registro e proteção de veículos, permissões de uso, limites, inatividade, negociação entre jogadores e acesso ao interior de trailers e motorhomes.
+- **Comprar veículos.** Veja os modelos disponíveis na [Loja de carros][garagem].
+- **Inatividade de Claim de veículos** — Caso o veículo passe mais de 7 dias sem que o dono **Chegue próximo ao veículo**, a claim pode ser contestada
+- **Armaduras** — Consultar nos guias de Mods
 
 ### Zumbis e zonas
 
-- **Planejar uma rota.** Consulte o [Mapa de regiões][mapa] antes de sair da base. As regiões têm regras de combate e características de zumbis próprias. Confira se o destino fica em área PvE ou PvP.
-- **Guia em preparação** — legenda do mapa, níveis de risco e diferenças entre regiões.
+As regiões controlam diretamente as propriedades de cada zumbi. Zumbis mais fortes e/ou com bônus podem dar pontos de kill extras.
 
-### Espólios e progressão
+| Zumbi | N° de Kills |
+| --- | --- |
+| Zumbi normal | +1 |
+| Sprinter | +4 |
+| Zumbi Resistente | 1 base + 1 para cada 2 hits consumidos |
+| Sprinter Resistente | 4 base + 1 para cada 2 hits consumidos |
+| Monstro de Silent Hill | 3 base + 1 para cada 2 hits consumidos |
+| Pyramid Head | 3 base +10 |
+| Nemesis, MrX | +50 |
 
-- Consulte sua experiência em [Status da conta][conta] e veja os [eventos comunitários][eventos] e as [operações][operacoes] da temporada.
-- Use a [Wiki de Itens][wiki] para consultar os itens catalogados pela plataforma.
-- **Guias em preparação** — onde encontrar equipamentos, como funcionam as missões, como registrar ou recuperar experiência e como criar livros de habilidade.
+1 ponto de kill = 1 crédito
+
+### Progressão do personagem
+
+A progressão do servidor possui várias frentes, para construção, craft, farm, roleplay, PvP, com destaque para os principais tipos de progressão:
+
+- Nível máximo de skills: 20
+- XP base 1x, força e fitness 1.25x
+- Diário para recuperar XP
+- Drops de itens de XP
+- Lifestyle: Hobbies
+- Craft de vacinas por meio de pesquisa
+- Painéis Solares
+- Armaduras e equipamentos nos carros
+- Craft de Armas e munições
+- Conquista e controle de território
+- Quests Semanais, trilhas de profissão, histórias
+- Quests secretas para descobrir com a gameplay
+- Segredos no mapa, caça à tesouros
+- Rankings
+- Aparências
+- Criação de Abelhas
+- Crafts de armas e bolsas lendárias
+- Construções de qualquer tile, porões
+
+E muito mais!
+
+Consulte nossos Guias de Mods para verificar como cada elemento desses funciona e como interagir com cada um.
 
 ### Facções e postos avançados
 
@@ -192,8 +249,18 @@ O servidor possui funcionalidade dinâmicas.
 - Para relatar um erro, abra um [chamado de suporte][suporte]. Informe o servidor, o nome do personagem, quando aconteceu, o que você tentou fazer e o que ocorreu. Anexe capturas de tela quando ajudarem a mostrar o problema.
 - Se o erro envolver uma compra ou transferência, inclua a movimentação correspondente da [Carteira][carteira] no chamado.
 
+## Exclusividade Apocalipse [BR]
+
+Confira abaixo funcionalidades, ferramentas, mods, e sistemas que o servidor dispõe para os usuários de maneira exclusiva que nenhum outro servidor oferece.
+
+### Como utilizar o Proxy
+### Auto-atendimento de Softwipe
+### Junkebox
+### Meus veículos
+
 [inicio]: https://plataforma.apocalipse.cloud/
 [entrar]: https://plataforma.apocalipse.cloud/login
+[privacy]: https://plataforma.apocalipse.cloud/privacy
 [launcher]: https://plataforma.apocalipse.cloud/launcher/download
 [virustotal-relatorio]: https://www.virustotal.com/gui/url/8a961f5c97f87002d56a2f2ebee752f0575705bdbac9fcd3f85b4c880fd0e96c
 [virustotal-url]: https://www.virustotal.com/gui/home/url

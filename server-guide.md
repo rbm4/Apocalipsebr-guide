@@ -24,9 +24,10 @@ ATENÇÃO ⚠️ PARA ENTRAR NO SERVIDOR ENTRE NA VERSÃO CORRETA:
 ### Conecte diretamente
 
 1. Dentro do jogo, clique em "Multijogador" > "Adicionar servidor"
-2. Digite Nome: 
-- Apocalipse BR IP: apocalipse.cloud 
-- Porta: 16261
+2. Digite: 
+    - Nome: Apocalipse BR
+    - IP: apocalipse.cloud 
+    - Porta: 16261
 3. Salvar
 
    ![Configuração do servidor](assets/server-config.png)

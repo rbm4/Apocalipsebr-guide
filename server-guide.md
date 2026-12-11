@@ -23,32 +23,52 @@ ATENÇÃO ⚠️ PARA ENTRAR NO SERVIDOR ENTRE NA VERSÃO CORRETA:
 
 ### Conecte diretamente
 
-1. Dentro do jogo, clique em "Multijogador" > "Adicionar servidor"
-2. Digite: 
+1. #### Dentro do jogo, clique em "Multijogador" > "Adicionar servidor"
+2. #### Digite: 
     - Nome: Apocalipse BR
     - IP: apocalipse.cloud 
     - Porta: 16261
-3. Salvar
+3. #### Salvar
 
-   ![Configuração do servidor](assets/server-config.png)
+    ![Configuração do servidor](assets/server-config.png)
 
-4. Adicione uma nova conta com o usuário e senha desejados e conecte
+4. #### Adicione uma nova conta com o usuário e senha desejados e conecte
 
-### (Recomendado) Launcher Apocalipse [BR]
+### Launcher Apocalipse [BR] (RECOMENDADO) 
 
 O launcher para Windows abre a instalação do Project Zomboid que você baixou pela Steam, prepara os mods do perfil escolhido e oferece ajustes de desempenho.
 
 #### Baixar, instalar e jogar no Windows
 
 1. [Entre na plataforma com a Steam][entrar] antes de abrir o launcher. Use a mesma conta Steam com que você joga Project Zomboid. Esse primeiro acesso registra seu SteamID na plataforma para o login automático.
+
 2. Na plataforma, clique em [Baixar para Windows (.msi)][launcher]. Abra o arquivo baixado, conclua a instalação e abra o **Apocalipse [BR] Launcher** pelo menu Iniciar.
 
-   ![Assistente de primeira instalação do Apocalipse BR Launcher no Windows](assets/launcher-instalacao-windows.png)
+3. Siga as instruções de configuração inicial, caso necessário identifique a pasta de instalação do Zomboid manualmente. O launcher depende da Steam aberta e logada na sua conta.
 
-3. Deixe o aplicativo da Steam aberto com a mesma conta e selecione **Project Zomboid** no launcher. Em **Opções**, clique em **Detectar pasta (recomendado)**. Se a detecção falhar, use **Escolher pasta** e indique a pasta onde o jogo está instalado pela Steam.
 4. Na aba **Project Zomboid**, selecione o perfil desejado e clique em **Atualizar e Jogar**. Aguarde a preparação dos mods e, quando o jogo abrir, selecione o Apocalipse [BR] no menu do jogo.
 
-O login automático usa uma confirmação temporária da Steam para validar seu SteamID e localizar o usuário do jogo associado ao seu personagem. Assim, você pode entrar sem digitar a senha do jogo a cada conexão. Se ainda não tiver um usuário vinculado, siga as orientações do primeiro acesso no jogo. Você pode conferir o personagem registrado em [Status da conta][conta].
+#### Problemas comuns de download
+
+É comum em máquinas com Windows SmartScreen padrão terem os seguintes bloqueios:
+1. #### O Arquivo Normalmente não é baixado
+
+    ![Arquivo Normalmente não é baixado](assets/download-edge.jpg)
+    - Clique no botão "..." indicado na imagem acima
+
+    ![Arquivo Normalmente não é baixado](assets/download-edge-relatar-seguro.jpg)
+    - Clique na opção "Manter"
+
+    ![Arquivo Normalmente não é baixado](assets/download-edge-relatar-seguro-manter.jpg)
+    - Expanda a opção do botão "Excluir" e selecione "Manter mesmo assim"
+
+2. #### O SmartScreen Protegeu seu PC
+    ![More Info](assets/smartscreen.jpg)
+    - Clique no link "More info", ou "Mais informações" em português
+
+    ![Run anyway](assets/smartscreen-runanyway.jpg)
+    - Clique na opção "Run anyway" ou "Executar mesmo assim" em português
+
 
 #### Verificar o link de download no VirusTotal
 
@@ -63,14 +83,15 @@ O link oficial redireciona para o instalador da versão mais recente. Para consu
 
 Ao abrir, o launcher procura uma nova versão. Quando a atualização estiver pronta, feche o jogo e selecione **Atualizar e reiniciar**. Confirme a solicitação do Windows, se aparecer, e aguarde o launcher reabrir. Se a atualização falhar, você pode [baixar o instalador atual][launcher] e executá-lo manualmente.
 
-![Aviso de nova versão com a opção Atualizar e reiniciar no launcher](assets/launcher-atualizacao-automatica.png)
+![Aviso de nova versão com a opção Atualizar e reiniciar no launcher](assets/auto-update.jpg)
 
 #### Otimizações e mods Java autorizados
 
+O launcher dispõe de várias configurações para otimizar uso de memória, processamento e, no geral, melhorar FPS dos clients. 
+
 Em **Opções → Otimizações ApocBR**, passe o mouse sobre cada opção para ver o que ela muda. As alterações valem na próxima vez que você iniciar o jogo.
 
-- **Reduzir a área carregada do mapa** diminui a quantidade de mapa que o jogo precisa manter carregada. Com o zoom afastado, você pode ver uma área menor ao redor do personagem.
-- **Reconciliação de construções** reduz o trabalho que o jogo faz para atualizar edifícios e cômodos quando muda a área carregada.
+![Otimizações clients](assets/otimicazoes.jpg)
 
 Ao clicar em **Atualizar e Jogar**, o launcher baixa e verifica os mods da Oficina previstos no perfil e prepara automaticamente os mods Java autorizados e suas dependências, como o ZombieBuddy. A lista de mods da partida multijogador segue as regras do servidor. Os perfis de [Viewpoint](#viewpoint) ajustam automaticamente as otimizações que precisam ficar desativadas por compatibilidade.
 
@@ -80,6 +101,9 @@ O Apocalipse [BR] oferece **suporte nativo ao Project Viewpoint** é um mod opci
 
 Para usufruir da configuração automática do Viewpoint, utilize o [Launcher do Apocalipse BR][launcher] com alguma das opções de perfil "Viewpoint", a depender de quais mods você deseja utilizar.
 
+![Perfis de mod java](assets/perfis.jpg)
+
+Novos mods java client-side que forem suportados pelo server serão disponibilizados automaticamente via Launcher.
 
 ## Carteira e lojas
 
@@ -94,17 +118,17 @@ Entre com a Steam para usar os serviços da plataforma. Nas compras com dólares
 | [Status da conta][conta] | Consultar seu personagem e sua experiência, alterar a senha do jogo ou usar **Unstuck** se o personagem ficar preso. |
 
 Créditos na carteira são possíveis de adquirir por meio de:
-- Quests
+- Abates de Zumbis
 - Vendendo itens no mercado
+- Quests
 - Doações
-- Abate de Zumbis
 
 ## Temporada e comunidade
 
 O servidor possui funcionalidade dinâmicas.
 
 - [Eventos comunitários][eventos] — confira as atividades anunciadas e os detalhes de cada evento. Eventos financiado por jogadores para aumentar XP e Drop de itens
-- [Rankings][jogador] — acompanhe os destaques em abates, tempo de sobrevivência e controle territorial por facção.
+- [Rankings][jogador] — acompanhe o topo dos rankings em abates, tempo de sobrevivência e controle territorial por facção.
 - [Discord oficial][discord] — acompanhe avisos, consulte as regras vigentes e converse com a comunidade.
 - [Operações][operacoes] — (EM DESENVOLVIMENTO) consulte as operações que estão agendadas.
 

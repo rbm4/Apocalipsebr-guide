@@ -21,7 +21,7 @@ ATENÇÃO ⚠️ PARA ENTRAR NO SERVIDOR ENTRE NA VERSÃO CORRETA:
 ![Opção Versão pública padrão na aba Versões e betas do Project Zomboid na Steam](assets/versao.jpg)
 - REMOVA TODOS OS MODS POR MEIO DO CLIENT DA STEAM, PARA EVITAR CONFLITOS AO CONECTAR NO SERVER
 
-## Conecte diretamente
+### Conecte diretamente
 
 1. Dentro do jogo, clique em "Multijogador" > "Adicionar servidor"
 2. Digite Nome: 
@@ -33,11 +33,11 @@ ATENÇÃO ⚠️ PARA ENTRAR NO SERVIDOR ENTRE NA VERSÃO CORRETA:
 
 4. Adicione uma nova conta com o usuário e senha desejados e conecte
 
-## (Recomendado) Launcher Apocalipse [BR]
+### (Recomendado) Launcher Apocalipse [BR]
 
 O launcher para Windows abre a instalação do Project Zomboid que você baixou pela Steam, prepara os mods do perfil escolhido e oferece ajustes de desempenho.
 
-### Baixar, instalar e jogar no Windows
+#### Baixar, instalar e jogar no Windows
 
 1. [Entre na plataforma com a Steam][entrar] antes de abrir o launcher. Use a mesma conta Steam com que você joga Project Zomboid. Esse primeiro acesso registra seu SteamID na plataforma para o login automático.
 2. Na plataforma, clique em [Baixar para Windows (.msi)][launcher]. Abra o arquivo baixado, conclua a instalação e abra o **Apocalipse [BR] Launcher** pelo menu Iniciar.
@@ -49,7 +49,7 @@ O launcher para Windows abre a instalação do Project Zomboid que você baixou 
 
 O login automático usa uma confirmação temporária da Steam para validar seu SteamID e localizar o usuário do jogo associado ao seu personagem. Assim, você pode entrar sem digitar a senha do jogo a cada conexão. Se ainda não tiver um usuário vinculado, siga as orientações do primeiro acesso no jogo. Você pode conferir o personagem registrado em [Status da conta][conta].
 
-### Verificar o link de download no VirusTotal
+#### Verificar o link de download no VirusTotal
 
 Relatórios da plataforma **VirusTotal** sobre o Launcher do Apocalipse [BR]
 
@@ -58,13 +58,13 @@ Relatórios da plataforma **VirusTotal** sobre o Launcher do Apocalipse [BR]
 
 O link oficial redireciona para o instalador da versão mais recente. Para consultar o relatório do arquivo `.msi` que você baixou, [pesquise o SHA-256 do arquivo no VirusTotal][virustotal-busca]. Caso prefira, você também pode fazer o upload do instalador para o VirusTotal e validar diretamente o arquivo.
 
-### Atualizações automáticas do launcher
+#### Atualizações automáticas do launcher
 
 Ao abrir, o launcher procura uma nova versão. Quando a atualização estiver pronta, feche o jogo e selecione **Atualizar e reiniciar**. Confirme a solicitação do Windows, se aparecer, e aguarde o launcher reabrir. Se a atualização falhar, você pode [baixar o instalador atual][launcher] e executá-lo manualmente.
 
 ![Aviso de nova versão com a opção Atualizar e reiniciar no launcher](assets/launcher-atualizacao-automatica.png)
 
-### Otimizações e mods Java autorizados
+#### Otimizações e mods Java autorizados
 
 Em **Opções → Otimizações ApocBR**, passe o mouse sobre cada opção para ver o que ela muda. As alterações valem na próxima vez que você iniciar o jogo.
 
@@ -75,21 +75,14 @@ Ao clicar em **Atualizar e Jogar**, o launcher baixa e verifica os mods da Ofici
 
 ## Viewpoint
 
-O **Project Viewpoint** é um mod opcional que permite explorar Project Zomboid em primeira ou terceira pessoa, com renderização 3D e opções de iluminação.
+O Apocalipse [BR] oferece **suporte nativo ao Project Viewpoint** é um mod opcional que permite explorar Project Zomboid em primeira ou terceira pessoa, com renderização 3D e opções de iluminação.
 
-1. Com o jogo fechado, abra o seletor de perfil ao lado de **Atualizar e Jogar**. Escolha **Viewpoint** para começar. O launcher mostra as variantes publicadas pela equipe, como **Viewpoint Visible Loot**, que deixa os itens mais visíveis, e **Viewpoint + Tree Flicker Patch**, que inclui uma correção para a cintilação das árvores.
-2. Clique em **Atualizar e Jogar** e espere o launcher preparar o Viewpoint, o ZombieBuddy e os complementos do perfil.
-3. No jogo, pressione **O** para ativar ou desativar a câmera do Viewpoint, **Shift + O** para alternar entre primeira e terceira pessoa e **Delete** para abrir os ajustes de câmera e gráficos. [Controles na Oficina Steam][viewpoint-oficina]
-
-Para voltar ao visual isométrico padrão, feche o jogo e inicie de novo pelo perfil **Padrão**. Se tiver dificuldade para carregar o Viewpoint, abra **Ver detalhes** no launcher para conferir em qual etapa houve falha.
-
-## Mapa de regiões
-[Mapa de regiões][mapa]
+Para usufruir da configuração automática do Viewpoint, utilize o [Launcher do Apocalipse BR][launcher] com alguma das opções de perfil "Viewpoint", a depender de quais mods você deseja utilizar.
 
 
 ## Carteira e lojas
 
-Entre com a Steam para usar os serviços da plataforma. Nas compras com dólares do apocalipse, a carteira pertence à sua conta e a entrega vai para o destino indicado na compra.
+Entre com a Steam para usar os serviços da plataforma. Nas compras com dólares do apocalipse, a **carteira pertence à sua conta Steam** e a entrega vai para o **destino indicado na compra**.
 
 | Na plataforma | O que você pode fazer |
 | --- | --- |
@@ -99,14 +92,20 @@ Entre com a Steam para usar os serviços da plataforma. Nas compras com dólares
 | [Loja de carros][garagem] | Comprar veículos e escolher entre entrega na posição do personagem online ou em um ponto do mapa. |
 | [Status da conta][conta] | Consultar seu personagem e sua experiência, alterar a senha do jogo ou usar **Unstuck** se o personagem ficar preso. |
 
+Créditos na carteira são possíveis de adquirir por meio de:
+- Quests
+- Vendendo itens no mercado
+- Doações
+- Abate de Zumbis
+
 ## Temporada e comunidade
 
-A Umbrella Corporation chegou a Knox County. A história da temporada passa por laboratórios subterrâneos, materiais de pesquisa e a busca por uma vacina ou cura para a infecção do jogo.
+O servidor possui funcionalidade dinâmicas.
 
-- [Eventos comunitários][eventos] — confira as atividades anunciadas e os detalhes de cada evento.
-- [Operações][operacoes] — consulte as operações publicadas na plataforma.
+- [Eventos comunitários][eventos] — confira as atividades anunciadas e os detalhes de cada evento. Eventos financiado por jogadores para aumentar XP e Drop de itens
 - [Rankings][jogador] — acompanhe os destaques em abates, tempo de sobrevivência e controle territorial por facção.
 - [Discord oficial][discord] — acompanhe avisos, consulte as regras vigentes e converse com a comunidade.
+- [Operações][operacoes] — (EM DESENVOLVIMENTO) consulte as operações que estão agendadas.
 
 ## Guias do servidor
 
